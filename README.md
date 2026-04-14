@@ -18,7 +18,7 @@ yay -S hyprshot wlogout rofi-lbonn-wayland-git papirus-folders-git
 cd Documents    
     
 git clone https://github.com/vinceliuice/Graphite-gtk-theme.git    
-git clone https://github.com/nolik6/myRice.git
+git clone https://github.com/n1ks21/RICE.git
 ```
 
 # Step 4
@@ -26,11 +26,12 @@ git clone https://github.com/nolik6/myRice.git
 **Copy config**
 
 ```
-cd myRice    
+cd RICE    
 cp -r * ~/.config    
     
 cd Graphite-gtk-theme    
 ./install.sh
+papirus-folders -C white #check papirus-folders -h for more options
 ```
 
 # Step 5
